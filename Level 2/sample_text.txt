@@ -1,0 +1,5 @@
+
+This is a sample text file.
+It contains sample text to demonstrate the word count task.
+A good task is a fun task.
+Have fun!
